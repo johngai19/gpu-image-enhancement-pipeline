@@ -58,14 +58,14 @@ make build
 
 ```
 .
-├── src/capstone.cu        # the whole pipeline (main program)
-├── Makefile               # nvcc build: links cuFFT, cuBLAS, NPP and OpenCV
-├── run.sh                 # build + run with default arguments, logs to results/run_log.txt
-├── data/                  # test image (Lena.png) ships with the Coursera lab template and is not committed; place any grayscale PNG here as Lena.png
-├── results/               # generated outputs: 4 PNGs, metrics.csv, run_log.txt
-├── docs/presentation.html # slide deck presenting the project (see below)
-├── INSTALL                # installation notes
-└── LICENSE                # Apache License 2.0
+ src/capstone.cu        # the whole pipeline (main program)
+ Makefile               # nvcc build: links cuFFT, cuBLAS, NPP and OpenCV
+ run.sh                 # build + run with default arguments, logs to results/run_log.txt
+ data/                  # test image (Lena.png) ships with the Coursera lab template and is not committed; place any grayscale PNG here as Lena.png
+ results/               # generated outputs: 4 PNGs, metrics.csv, run_log.txt
+ docs/presentation.html # slide deck presenting the project (see below)
+ INSTALL                # installation notes
+ LICENSE                # Apache License 2.0
 ```
 
 ## Presentation
