@@ -1,0 +1,12 @@
+Installation
+============
+
+This project needs no installation step beyond the prerequisites:
+
+- CUDA toolkit 11.3 or later (nvcc, cuFFT, cuBLAS, NPP, Thrust)
+- OpenCV 4 C++ development files (headers and pkg-config opencv4)
+- A CUDA-capable GPU
+
+Build with `make build` (or `./run.sh`, which also runs the pipeline).
+The binary is written to `bin/capstone`; no files are installed
+outside the project directory.
